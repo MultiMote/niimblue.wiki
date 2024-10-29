@@ -1,17 +1,9 @@
 If you want to run Niimblue locally, you can use Docker as possible solution.
 
-At the moment you should build your own docker image, I will add shared images later.
-
-## Building
-
-```bash
-docker build -t niimblue .
-```
-
 ## Running
 
 ```bash
-docker run --name niimblue -p 8000:80 -d niimblue
+docker run --name niimblue -p 8000:80 -d ghcr.io/multimote/niimblue:latest
 ```
 
 Then navigate you browser to http://localhost:8000
