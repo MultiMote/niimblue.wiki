@@ -58,7 +58,7 @@ Create `docker-compose.yml`:
 ```yaml
 services:
   niimblue:
-    image: niimblue
+    image: ghcr.io/multimote/niimblue:latest
     volumes:
     - ./niimblue-ssl.conf:/etc/nginx/conf.d/default.conf
     - ./cert.pem:/etc/nginx/ssl/cert.pem
