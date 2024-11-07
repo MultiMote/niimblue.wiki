@@ -1,4 +1,71 @@
-Welcome to the niimblue wiki!
+## Features
+
+**✅ Currently implemented**:
+
+- Localization (English, Russian, [Simplified Chinese](https://github.com/MultiMote/niimblue/pull/19) currently supported).
+- Change print direction (controls from what side image will be encoded).
+- Label properties.
+- Label presets.
+- Import/export label presets.
+- Adding label presets yourself.
+- Autosaving last used label size.
+- Adding text, basic figures, images.
+- Adding icons.
+- Adding images by drag and drop.
+- Keyboard shortcuts:
+  * `Ctrl + V` insert image or text from clipboard ([#29](https://github.com/MultiMote/niimblue/pull/29))
+  * `Ctrl + D` - clone object
+  * `Ctrl + Z` - undo
+  * `Ctrl + Y` or `Ctrl + Shift + Z`- redo
+  * `→` `↓` `↑` `←` - move selected objects
+  * `Del` - delete selected objects
+  * `Esc` - discard selection
+- Adding QR codes ([#9](https://github.com/MultiMote/niimblue/pull/9)).
+- Adding Barcodes ([#10](https://github.com/MultiMote/niimblue/pull/10)).
+- Importing ZPL labels as images via [Labelary](https://labelary.com) API.
+- Cloning objects.
+- Deleting objects.
+- Undo/redo.
+- Move objects using the keyboard.
+- Some text controls (alignment, size, etc.).
+- Basic templating (dates currently supported):
+  * You can insert current datetime with `{dt}`.
+  * Dates can be formatted: `{dt | DD.MM.YYYY}`. [Day.js](https://day.js.org/docs/en/display/format) is used for date formatting.
+  * Objects with templating support: Text, Barcode (Code 128), QR Code.
+- Batch printing with CSV data.
+- Print preview. You can see how your label will look like before printing. 
+- Print offset ([#41](https://github.com/MultiMote/niimblue/issues/41#issuecomment-2460674507))
+- Remember your most used print preview dialog parameters.
+- Print without preview if printer is connected (use saved parameters).
+- Post-processing algorithms (Threshold, Dither) for image rasterization.
+- Save/load label (localStorage or file system).
+- Save/load menu with thumbnails.
+- Show localStorage used space, warn if data is too big.
+- If printer exists in models library, some parameters will be suggested (label types, print direction, etc.).
+
+
+**⚒ Todo**:
+
+- Warn on unsaved changed.
+- Vector objects controls (stroke width, fill, ect.).
+- Maybe discard selection by clicking on page background.
+- Printer settings menu (debug menu rework).
+- Variables menu.
+- Set what pages to print in multi-page prints (CSV).
+- Make app work offline (service workers).
+- Maybe bundle with browser to make standalone app.
+- UI/UX improvements. If you have any proposals - feel free to create [an issue](https://github.com/MultiMote/niimblue/issues) or pull request.
+- The rest of what I've forgotten.
+
+**🐞Bugs**:
+- Packets not sending anymore in certain situations (after print cancel, on error).
+- Inserted icon is not vertically centered.
+
+\* Implemented partially or needs some tweaks.
+
+See niimbluelib (hardware interface) features [here](https://github.com/MultiMote/niimbluelib/issues/2).
+
+## Other info
 
 [Running own instance with Docker](https://github.com/MultiMote/niimblue/wiki/Running-own-instance-with-Docker)
 
