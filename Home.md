@@ -63,7 +63,7 @@
 
 \* Implemented partially or needs some tweaks.
 
-See niimbluelib (hardware interface) features [here](https://github.com/MultiMote/niimbluelib/issues/2).
+See niimbluelib (hardware interface) features [here](https://github.com/MultiMote/niimbluelib/wiki#features).
 
 ## Other info
 
