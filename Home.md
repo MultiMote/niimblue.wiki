@@ -51,6 +51,7 @@
 - Maybe discard selection by clicking on page background.
 - Printer settings menu (debug menu rework).
 - Variables menu.
+- Canvas scaling.
 - Set what pages to print in multi-page prints (CSV).
 - Make app work offline (service workers).
 - Maybe bundle with browser to make standalone app.
