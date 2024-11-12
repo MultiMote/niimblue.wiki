@@ -70,4 +70,6 @@ See niimbluelib (hardware interface) features [here](https://github.com/MultiMot
 
 [Running own instance with Docker](https://github.com/MultiMote/niimblue/wiki/Running-own-instance-with-Docker)
 
+[Testing with Arch linux](https://github.com/MultiMote/niimblue/issues/43#issuecomment-2454117605) (Artix for example)
+
 [Discord Chat](https://discord.gg/qw2YxTmW) (troubleshooting, testing and other)
