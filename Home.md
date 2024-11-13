@@ -72,4 +72,6 @@ See niimbluelib (hardware interface) features [here](https://github.com/MultiMot
 
 [Testing with Arch linux](https://github.com/MultiMote/niimblue/issues/43#issuecomment-2454117605) (Artix for example)
 
+[niimbluelib docs](https://multimote.github.io/niimbluelib/) (NIIMBOT protocol and API)
+
 [Discord Chat](https://discord.gg/qw2YxTmW) (troubleshooting, testing and other)
