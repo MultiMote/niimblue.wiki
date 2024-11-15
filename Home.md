@@ -40,6 +40,7 @@
 - Post-processing algorithms (Threshold, Dither) for image rasterization.
 - Save/load label (localStorage or file system).
 - Save/load menu with thumbnails.
+- Export label to PNG.
 - Show localStorage used space, warn if data is too big.
 - If printer exists in models library, some parameters will be suggested (label types, print direction, etc.).
 
