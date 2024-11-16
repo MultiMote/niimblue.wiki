@@ -2,7 +2,11 @@
 
 **✅ Currently implemented**:
 
-- Localization (English, Russian, [Simplified Chinese](https://github.com/MultiMote/niimblue/pull/19) currently supported).
+- Localization:
+  * English
+  * Russian
+  * [Simplified Chinese](https://github.com/MultiMote/niimblue/pull/19)
+  * [German](https://github.com/MultiMote/niimblue/pull/48)
 - Change print direction (controls from what side image will be encoded).
 - Label properties.
 - Label presets.
