@@ -7,6 +7,7 @@
   * Russian
   * [Simplified Chinese](https://github.com/MultiMote/niimblue/pull/19)
   * [German](https://github.com/MultiMote/niimblue/pull/48)
+  * [Italian](https://github.com/MultiMote/niimblue/pull/50)
 - Change print direction (controls from what side image will be encoded).
 - Label properties.
 - Label presets.
