@@ -80,4 +80,4 @@ See niimbluelib (hardware interface) features [here](https://github.com/MultiMot
 
 [niimbluelib docs](https://multimote.github.io/niimbluelib/) (NIIMBOT protocol and API)
 
-[Discord Chat](https://discord.gg/qw2YxTmW) (troubleshooting, testing and other)
+[Discord Chat](https://discord.gg/jXPAfZVd8a) (troubleshooting, testing and other)
