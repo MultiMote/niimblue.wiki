@@ -48,6 +48,7 @@
 - Export label to PNG.
 - Show localStorage used space, warn if data is too big.
 - If printer exists in models library, some parameters will be suggested (label types, print direction, etc.).
+- Android app (still testing, check last artifact [here](https://github.com/MultiMote/niimblue/actions/workflows/build-android-app.yml)).
 
 
 **⚒ Todo**:
@@ -61,7 +62,6 @@
 - Cable (mirrored) labels.
 - Set what pages to print in multi-page prints (CSV).
 - Make app work offline (service workers).
-- Maybe bundle with browser to make standalone app.
 - UI/UX improvements. If you have any proposals - feel free to create [an issue](https://github.com/MultiMote/niimblue/issues) or pull request.
 - The rest of what I've forgotten.
 
