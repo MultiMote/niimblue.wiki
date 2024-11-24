@@ -13,6 +13,11 @@
 - Label presets.
 - Import/export label presets.
 - Adding label presets yourself.
+- Label shapes: rectangle, rounded rectangle, circle.
+- Double (cable) labels. Tail length and tail position can be configured. 
+
+  ![image](https://github.com/user-attachments/assets/bb3f6337-69e1-4cd7-9207-4887496bfa49)
+
 - Autosaving last used label size.
 - Adding text, basic figures, images.
 - Adding icons.
