@@ -4,7 +4,7 @@
 
 - Localization:
 
-  [![Состояние перевода](https://weblate.mmote.ru/widget/niimblue/web/multi-auto.svg)](https://weblate.mmote.ru/engage/niimblue/)
+  [![translation](https://weblate.mmote.ru/widget/niimblue/web/multi-auto.svg)](https://weblate.mmote.ru/engage/niimblue/)
 
 - Change print direction (controls from what side image will be encoded).
 - Label properties.
