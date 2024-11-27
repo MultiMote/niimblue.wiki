@@ -63,7 +63,6 @@
 - Printer settings menu (debug menu rework).
 - Variables menu.
 - Canvas scaling.
-- Cable (mirrored) labels.
 - Set what pages to print in multi-page prints (CSV).
 - Make app work offline (service workers).
 - Migrate to fabric 6.
