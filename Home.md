@@ -16,6 +16,7 @@
 
   ![image](https://github.com/user-attachments/assets/bb3f6337-69e1-4cd7-9207-4887496bfa49)
 
+- Mirroring for double (cable) labels.
 - Autosaving last used label size.
 - Adding text, basic figures, images.
 - Adding icons.
