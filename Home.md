@@ -29,13 +29,13 @@
   * `→` `↓` `↑` `←` - move selected objects
   * `Del` - delete selected objects
   * `Esc` - discard selection
+- Zoom with mouse wheel ([#59](https://github.com/MultiMote/niimblue/pull/59))
 - Adding QR codes ([#9](https://github.com/MultiMote/niimblue/pull/9)).
 - Adding Barcodes ([#10](https://github.com/MultiMote/niimblue/pull/10)).
 - Importing ZPL labels as images via [Labelary](https://labelary.com) API.
 - Cloning objects.
 - Deleting objects.
 - Undo/redo.
-- Move objects using the keyboard.
 - Some text controls (alignment, size, etc.).
 - Basic templating (dates currently supported):
   * You can insert current datetime with `{dt}`.
