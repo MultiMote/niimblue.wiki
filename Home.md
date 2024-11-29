@@ -57,6 +57,7 @@
 
 **⚒ Todo**:
 
+- Migrate to svelte 5.
 - Warn on unsaved changed.
 - Vector objects controls (stroke width, fill, ect.).
 - Maybe discard selection by clicking on page background.
