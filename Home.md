@@ -65,7 +65,6 @@
 - Canvas scaling.
 - Set what pages to print in multi-page prints (CSV).
 - Make app work offline (service workers).
-- Migrate to fabric 6.
 - UI/UX improvements. If you have any proposals - feel free to create [an issue](https://github.com/MultiMote/niimblue/issues) or pull request.
 - The rest of what I've forgotten.
 
