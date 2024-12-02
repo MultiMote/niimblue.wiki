@@ -57,6 +57,8 @@
 
 **⚒ Todo**:
 
+- Features list rework.
+- Centering when label split enabled.
 - Warn on unsaved changed.
 - Vector objects controls (stroke width, fill, ect.).
 - Maybe discard selection by clicking on page background.
