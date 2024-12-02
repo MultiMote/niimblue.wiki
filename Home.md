@@ -35,6 +35,7 @@
 - Importing ZPL labels as images via [Labelary](https://labelary.com) API.
 - Cloning objects.
 - Deleting objects.
+- Centering objects (on double labels too).
 - Undo/redo.
 - Some text controls (alignment, size, etc.).
 - Basic templating (dates currently supported):
@@ -58,7 +59,6 @@
 **⚒ Todo**:
 
 - Features list rework.
-- Centering when label split enabled.
 - Warn on unsaved changed.
 - Vector objects controls (stroke width, fill, ect.).
 - Maybe discard selection by clicking on page background.
