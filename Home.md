@@ -53,7 +53,7 @@
 - Export label to PNG.
 - Show localStorage used space, warn if data is too big.
 - If printer exists in models library, some parameters will be suggested (label types, print direction, etc.).
-- Android app (still testing, check last artifact [here](https://github.com/MultiMote/niimblue/actions/workflows/build-android-app.yml)).
+- Android app (still testing, check [Releases](https://github.com/MultiMote/niimblue/releases/tag/snapshot) for apk).
 
 
 **⚒ Todo**:
