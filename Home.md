@@ -45,6 +45,8 @@
 - Batch printing with CSV data.
 - Print preview. You can see how your label will look like before printing. 
 - Print offset ([#41](https://github.com/MultiMote/niimblue/issues/41#issuecomment-2460674507))
+- Print with OS printer (Chrome print dialog). \*
+  * Currently have some DPI problems so images may be blurry. Currently I don't know how to fix it.
 - Remember your most used print preview dialog parameters.
 - Print without preview if printer is connected (use saved parameters).
 - Post-processing algorithms (Threshold, Dither) for image rasterization.
