@@ -66,7 +66,8 @@
 - Maybe discard selection by clicking on page background.
 - Printer settings menu (debug menu rework).
 - Variables menu.
-- Canvas scaling.
+- Rework canvas scaling.
+- Insert images with dropping on canvas.
 - Set what pages to print in multi-page prints (CSV).
 - Make app work offline (service workers).
 - Maybe migrate to svelte 5.
