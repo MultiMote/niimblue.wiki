@@ -60,6 +60,7 @@
 
 **⚒ Todo**:
 
+- Firmware update functionality.
 - Features list rework.
 - Warn on unsaved changed.
 - Vector objects controls (stroke width, fill, ect.).
