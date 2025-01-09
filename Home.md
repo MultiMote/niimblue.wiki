@@ -56,11 +56,11 @@
 - Show localStorage used space, warn if data is too big.
 - If printer exists in models library, some parameters will be suggested (label types, print direction, etc.).
 - Android app (still testing, check [Releases](https://github.com/MultiMote/niimblue/releases/tag/snapshot) for apk).
+- Firmware flasher.
 
 
 **⚒ Todo**:
 
-- Firmware update functionality.
 - Features list rework.
 - Warn on unsaved changed.
 - Vector objects controls (stroke width, fill, ect.).
