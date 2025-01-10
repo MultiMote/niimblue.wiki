@@ -60,12 +60,12 @@ services:
   niimblue:
     image: ghcr.io/multimote/niimblue:latest
     volumes:
-    - ./niimblue-ssl.conf:/etc/nginx/conf.d/default.conf
-    - ./cert.pem:/etc/nginx/ssl/cert.pem
-    - ./key.pem:/etc/nginx/ssl/key.pem
+      - ./niimblue-ssl.conf:/etc/nginx/conf.d/default.conf
+      - ./cert.pem:/etc/nginx/ssl/cert.pem
+      - ./key.pem:/etc/nginx/ssl/key.pem
     ports:
-    - "8080:80"
-    - "8443:443"
+      - "8080:80"
+      - "8443:443"
 ```
 
 Run everything
