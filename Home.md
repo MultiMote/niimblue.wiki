@@ -56,7 +56,7 @@
 - Show localStorage used space, warn if data is too big.
 - If printer exists in models library, some parameters will be suggested (label types, print direction, etc.).
 - Android app (still testing, check [Releases](https://github.com/MultiMote/niimblue/releases/tag/snapshot) for apk).
-- Firmware flasher. You can download firmwares [here](https://dev.mmote.ru/niimbot-fw).
+- Firmware flasher. Collected firmwares is hosted [here](https://dev.mmote.ru/niimbot-fw).
 
 
 **⚒ Todo**:
