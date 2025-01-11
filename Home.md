@@ -55,8 +55,9 @@
 - Export label to PNG.
 - Show localStorage used space, warn if data is too big.
 - If printer exists in models library, some parameters will be suggested (label types, print direction, etc.).
-- Android app (still testing, check [Releases](https://github.com/MultiMote/niimblue/releases/tag/snapshot) for apk).
-- iOS app ([#62](https://github.com/MultiMote/niimblue/pull/62)).
+- Experimental standalone apps:
+  * Android (check [Releases](https://github.com/MultiMote/niimblue/releases/tag/snapshot) for apk).
+  * iOS ([#62](https://github.com/MultiMote/niimblue/pull/62)).
 - Firmware flasher. Collected firmwares are hosted [here](https://dev.mmote.ru/niimbot-fw).
 
 
