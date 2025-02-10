@@ -80,6 +80,7 @@
 **🐞Bugs**:
 - Packets not sending anymore in certain situations (after print cancel, on error).
 - Inserted icon is not vertically centered.
+- Added element invisible sometimes.
 
 \* Implemented partially or needs some tweaks.
 
