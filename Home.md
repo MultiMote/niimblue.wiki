@@ -70,6 +70,7 @@
 - Printer settings menu (debug menu rework).
 - Variables menu.
 - Rework canvas scaling.
+- Implement multi-poage prints natively.
 - DPI selector in label settings.
 - Insert images with dropping on canvas.
 - Set what pages to print in multi-page prints (CSV).
