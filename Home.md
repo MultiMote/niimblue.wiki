@@ -1,6 +1,6 @@
 ## Features
 
-**✅ Currently implemented**:
+### ✅ Currently implemented
 
 - Localization:
 
@@ -60,8 +60,7 @@
   * iOS ([#62](https://github.com/MultiMote/niimblue/pull/62)).
 - Firmware flasher. Collected firmwares are hosted [here](https://dev.mmote.ru/niimbot-fw).
 
-
-**⚒ Todo**:
+### ⚒ Todo
 
 - Features list rework.
 - Warn on unsaved changed.
@@ -80,7 +79,7 @@
 - UI/UX improvements. If you have any proposals - feel free to create [an issue](https://github.com/MultiMote/niimblue/issues) or pull request.
 - The rest of what I've forgotten.
 
-**🐞Bugs**:
+### 🐞Bugs
 - Packets not sending anymore in certain situations (after print cancel, on error).
 - Inserted icon is not vertically centered.
 - Added element invisible sometimes.
