@@ -69,6 +69,7 @@
 - Printer settings menu (debug menu rework).
 - Variables menu.
 - Rework canvas scaling.
+- Canvas clear button.
 - Font autosize.
 - Implement multi-poage prints natively.
 - DPI selector in label settings.
