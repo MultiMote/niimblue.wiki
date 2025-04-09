@@ -71,7 +71,7 @@
 - Rework canvas scaling.
 - Canvas clear button.
 - Font autosize.
-- Implement multi-poage prints natively.
+- Implement multi-page prints natively.
 - DPI selector in label settings.
 - Insert images with dropping on canvas.
 - Set what pages to print in multi-page prints (CSV).
