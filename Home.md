@@ -70,6 +70,7 @@
 - Variables menu.
 - Rework canvas scaling.
 - Canvas clear button.
+- Duplicate multiple items.
 - Font autosize.
 - Implement multi-page prints natively.
 - DPI selector in label settings.
@@ -77,6 +78,7 @@
 - Set what pages to print in multi-page prints (CSV).
 - Make app work offline (service workers).
 - Maybe migrate to svelte 5.
+- Maybe importing .jcps labels.
 - UI/UX improvements. If you have any proposals - feel free to create [an issue](https://github.com/MultiMote/niimblue/issues) or pull request.
 - The rest of what I've forgotten.
 
