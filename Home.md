@@ -69,8 +69,6 @@
 - Printer settings menu (debug menu rework).
 - Variables menu.
 - Rework canvas scaling.
-- Canvas clear button.
-- Duplicate multiple items.
 - Font autosize.
 - Implement multi-page prints natively.
 - DPI selector in label settings.
