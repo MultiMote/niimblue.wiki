@@ -43,14 +43,6 @@ server {
       root   /usr/share/nginx/html;
   }
 }
-
-# redirect http to https
-server {
-  listen 80;
-  location / {
-    return 301 https://niim.lan$request_uri;
-  }
-}
 ```
 
 Create `docker-compose.yml`:
@@ -64,7 +56,6 @@ services:
       - ./cert.pem:/etc/nginx/ssl/cert.pem
       - ./key.pem:/etc/nginx/ssl/key.pem
     ports:
-      - "8080:80"
       - "8443:443"
 ```
 
