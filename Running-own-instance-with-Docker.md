@@ -3,10 +3,10 @@ If you want to run Niimblue locally, you can use Docker as possible solution.
 ## Running
 
 ```bash
-docker run --name niimblue -p 8000:80 -d ghcr.io/multimote/niimblue:latest
+docker run --name niimblue -p 8080:80 -d ghcr.io/multimote/niimblue:latest
 ```
 
-Then navigate you browser to http://localhost:8000
+Then navigate you browser to http://localhost:8080
 
 ## SSL (docker compose)
 
