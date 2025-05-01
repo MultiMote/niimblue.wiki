@@ -7,7 +7,7 @@ Use firmware only for your printer model. Also do not use different major firmwa
 
    ![NVIDIA_Share_Uuw9EUxbuF](https://github.com/user-attachments/assets/7fce2d06-4752-422e-a20e-5c5211625fae)
 
-3. Press "Update FW" and choose firmware file.
+3. Press "Upgrade FW" and choose firmware file.
 
 4. Wait for flashing is finished. Please keep NiimBlue tab on the foreground.
 
