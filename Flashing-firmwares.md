@@ -4,7 +4,7 @@
 
 2. Connect your printer. Prefer USB connection (firmware process will be faster).
 
-   Open the printer "gear" menu, enter new firmware version (it should me math the version of bin file).
+   Open the printer "gear" menu, enter new firmware version (it should match the version of bin file).
 
    ![NVIDIA_Share_Uuw9EUxbuF](https://github.com/user-attachments/assets/7fce2d06-4752-422e-a20e-5c5211625fae)
 
