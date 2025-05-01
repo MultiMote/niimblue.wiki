@@ -13,5 +13,5 @@ Use firmware only for your printer model. Also do not use different major firmwa
 
     ![image](https://github.com/user-attachments/assets/329f8485-92e2-4a54-9fd1-1ccb65c0a2b1)
 
-5. After flashing, devise will be unresponsible for the couple of seconds.
+5. After flashing, device will be unresponsible for the couple of seconds.
 
