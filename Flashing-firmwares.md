@@ -11,7 +11,7 @@ Use firmware only for your printer model. Also do not use different major firmwa
 
 4. Wait for flashing is finished. Please keep NiimBlue tab on the foreground.
 
-![image](https://github.com/user-attachments/assets/329f8485-92e2-4a54-9fd1-1ccb65c0a2b1)
+    ![image](https://github.com/user-attachments/assets/329f8485-92e2-4a54-9fd1-1ccb65c0a2b1)
 
 5. After flashing, devise will be unresponsible for the couple of seconds.
 
