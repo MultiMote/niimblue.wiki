@@ -9,8 +9,8 @@ Packet capture files are what makes NiimBlue support new models.
 3. Run `USBPcapCMD.exe`, enter hub number (you should find your printer in the list, that's 1 in my case), press Enter.
 
     ![image](https://github.com/user-attachments/assets/62f5428a-2bd9-4ae3-8ce4-90dbf9526bfe)
-
-    ![image](https://github.com/user-attachments/assets/1fc22644-ccb7-482b-95f8-00a35669d475)
+    
+    ![image](https://github.com/user-attachments/assets/5a8124f0-9af5-415c-a817-91cc3558f5c0)
 
 3. Enter filename, press Enter. Then nothing will happen. App will capture the USB traffic.
 
