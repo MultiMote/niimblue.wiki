@@ -1,3 +1,9 @@
+## Why I can't print on non-original labels
+
+NiimBlue does not use any hacks to bypass paper restrictions.
+It is not possible without firmware/tag modifications.
+You still need a valid RFID tag to print.
+
 ## Font list is empty, how to add fonts?
 
 ![image](https://github.com/user-attachments/assets/8de15422-ea4c-40ef-a7ef-e0e8cbbac513)
