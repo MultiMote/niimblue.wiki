@@ -4,9 +4,17 @@
 
 Solution:
 
-Press "Fetch fonts" button (visible if your browser [supports this feature](https://developer.mozilla.org/en-US/docs/Web/API/Window/queryLocalFonts#browser_compatibility)). List will be filled with system fonts. Font list will be cached to browser localStorage.
+Press "Fetch fonts" button (visible if your browser [supports this feature](https://developer.mozilla.org/en-US/docs/Web/API/Window/queryLocalFonts#browser_compatibility)). List will be filled with system fonts.
 
 ![image](https://github.com/user-attachments/assets/195e249c-bf0f-457d-83e7-1b95a31e51ce)
+
+Font list will be cached to browser localStorage.
+
+You can also provide own list by setting "font_cache" variable (F12 DevTools panel).
+
+![image](https://github.com/user-attachments/assets/346e8f5a-acc5-4d3c-b15a-2594a75e76b7)
+
+Example: `["Arial","Noto Sans Variable","Calibri"]`
 
 ## `No port selected by the user` or `Web Bluetooth is not supported on this platform`
 
