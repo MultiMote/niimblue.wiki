@@ -70,6 +70,8 @@
 - Variables menu.
 - Rework canvas scaling.
 - Font autosize.
+- Query fonts from Android app.
+- Add custom fonts.
 - Implement multi-page prints natively.
 - DPI selector in label settings.
 - Insert images with dropping on canvas.
