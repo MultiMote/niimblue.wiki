@@ -1,4 +1,4 @@
-## Why I can't print on non-original labels
+## Why I can't print on non-original labels?
 
 NiimBlue does not use any hacks to bypass paper restrictions.
 It is not possible without firmware/tag modifications.
