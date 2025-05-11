@@ -4,7 +4,7 @@
 
 Solution:
 
-Press "Fetch fonts" button. If your browser supports this feature, list will be filled with system fonts. Font list will be cached to browser localStorage.
+Press "Fetch fonts" button (visible if your browser [supports this feature](https://developer.mozilla.org/en-US/docs/Web/API/Window/queryLocalFonts#browser_compatibility)). List will be filled with system fonts. Font list will be cached to browser localStorage.
 
 ![image](https://github.com/user-attachments/assets/195e249c-bf0f-457d-83e7-1b95a31e51ce)
 
