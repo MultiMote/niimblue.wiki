@@ -4,6 +4,12 @@ NiimBlue does not use any hacks to bypass paper restrictions.
 It is not possible without firmware/tag modifications.
 You still need a valid RFID tag to print.
 
+## My printed labels are blank
+
+Before creating an Issue, try to print with original app. Maybe the problem is not NiimBlue.
+
+NiimBlue tries to support a wide range of models, but not all may be compatible. In order to add support for your model, you will need to do a packet dump of a successful print (see relevant Wiki page).
+
 ## Font list is empty, how to add fonts?
 
 ![image](https://github.com/user-attachments/assets/8de15422-ea4c-40ef-a7ef-e0e8cbbac513)
