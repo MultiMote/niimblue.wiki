@@ -14,7 +14,8 @@ NiimBlue tries to support a wide range of models, but not all may be compatible.
 
 You can see the red line on your canvas. Roughly speaking, this is the position of the printer's print head relative to the label.
 
-![printdir](https://github.com/user-attachments/assets/6faf50a1-e53e-46b9-b33d-a9a85fc1e555)
+![printdir](https://github.com/user-attachments/assets/6a1f8960-290f-45aa-b5fd-47ef50c658cf)
+
 
 ## Font list is empty, how to add fonts?
 
