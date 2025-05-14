@@ -10,6 +10,12 @@ Before creating an Issue, try to print with original app. Maybe the problem is n
 
 NiimBlue tries to support a wide range of models, but not all may be compatible. In order to add support for your model, you will need to do a packet dump of a successful print (see relevant Wiki page).
 
+## What is print direction?
+
+You can see the red line on your canvas. Roughly speaking, this is the position of the printer's print head relative to the label.
+
+![printdir](https://github.com/user-attachments/assets/4f086acf-bdb0-4ce1-8bc1-a2ab49dc87e4)
+
 ## Font list is empty, how to add fonts?
 
 ![image](https://github.com/user-attachments/assets/8de15422-ea4c-40ef-a7ef-e0e8cbbac513)
