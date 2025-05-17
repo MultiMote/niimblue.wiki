@@ -2,7 +2,10 @@
 
 NiimBlue does not use any hacks to bypass paper restrictions.
 It is not possible without firmware/tag modifications.
+
 You still need a valid RFID tag to print.
+
+In addition, the printer also stores the tag data in internal memory (something around 10 tags), so you can't trick the printer by removing the tag after reading it and printing without increasing the counter (unless you have old model). The tag data will be written to the tag the next time it is read.
 
 ## My printed labels are blank
 
