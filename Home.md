@@ -68,7 +68,7 @@
 - Maybe discard selection by clicking on page background.
 - Printer settings menu (debug menu rework).
 - Variables menu.
-- Rework canvas scaling.
+- Rework canvas scaling (https://codepen.io/Fjonan/pen/QwLgEby as reference maybe).
 - Font autosize.
 - Query fonts from Android app.
 - Add custom fonts.
