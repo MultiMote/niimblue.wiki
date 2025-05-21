@@ -73,7 +73,6 @@
 - Query fonts from Android app.
 - Add custom fonts.
 - Implement multi-page prints natively.
-- DPI selector in label settings.
 - Insert images with dropping on canvas.
 - Set what pages to print in multi-page prints (CSV).
 - Make app work offline (service workers).
