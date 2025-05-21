@@ -27,7 +27,7 @@
   * `Ctrl + Z` - undo
   * `Ctrl + Y` or `Ctrl + Shift + Z`- redo
   * `→` `↓` `↑` `←` - move selected objects
-  * `Del` - delete selected objects
+  * `Del` or `Backspace` - delete selected objects
   * `Esc` - discard selection
 - Zoom with mouse wheel ([#59](https://github.com/MultiMote/niimblue/pull/59))
 - Adding QR codes ([#9](https://github.com/MultiMote/niimblue/pull/9)).
