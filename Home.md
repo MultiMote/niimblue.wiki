@@ -30,6 +30,7 @@
   * Adding QR codes ([#9](https://github.com/MultiMote/niimblue/pull/9)).
   * Adding Barcodes ([#10](https://github.com/MultiMote/niimblue/pull/10)).
   * Importing ZPL labels as images via [Labelary](https://labelary.com) API.
+  * Adding ZPL labels (☁Labelary API) as images.
   * Cloning objects.
   * Deleting objects.
   * Centering objects (on double labels too).
@@ -43,7 +44,6 @@
 - Save/load menu:
   * Export/import label to localStorage or file system in JSON format.
   * Export label to PNG.
-  * Import ZPL labels (☁Labelary API).
   * Label thumbnails.
   * Show localStorage used space, warn if data is too big.
 - Print preview: 
