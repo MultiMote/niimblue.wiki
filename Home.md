@@ -4,53 +4,56 @@
 
 - Localization:<br>
     [![translation](https://weblate.mmote.ru/widget/niimblue/web/multi-auto.svg)](https://weblate.mmote.ru/engage/niimblue/)
-- Change print direction (controls from what side image will be encoded).
-- Label properties.
-- Label presets.
-- Import/export label presets.
-- Adding label presets yourself.
-- Label shapes: rectangle, rounded rectangle, circle.
-- Double (cable) labels. Tail length and tail position can be configured.<br>
+- Advanced label properties editor:
+  * Label presets.
+  * Import/export label presets.
+  * Change print direction (controls from what side image will be encoded).
+  * Adding label presets yourself.
+  * Label shapes: rectangle, rounded rectangle, circle.
+  * Double (cable) labels. Tail length and tail position can be configured.<br>
     ![image](https://github.com/user-attachments/assets/bb3f6337-69e1-4cd7-9207-4887496bfa49)
-- Mirroring for double (cable) labels.
-- Autosaving last used label size.
-- Adding text, basic figures, images.
-- Adding icons.
-- Adding images by drag and drop.
-- Keyboard shortcuts:
-  * `Ctrl + V` insert image or text from clipboard ([#29](https://github.com/MultiMote/niimblue/pull/29))
-  * `Ctrl + D` - clone object
-  * `Ctrl + Z` - undo
-  * `Ctrl + Y` or `Ctrl + Shift + Z`- redo
-  * `→` `↓` `↑` `←` - move selected objects
-  * `Del` or `Backspace` - delete selected objects
-  * `Esc` - discard selection
-- Zoom with mouse wheel ([#59](https://github.com/MultiMote/niimblue/pull/59))
-- Adding QR codes ([#9](https://github.com/MultiMote/niimblue/pull/9)).
-- Adding Barcodes ([#10](https://github.com/MultiMote/niimblue/pull/10)).
-- Importing ZPL labels as images via [Labelary](https://labelary.com) API.
-- Cloning objects.
-- Deleting objects.
-- Centering objects (on double labels too).
-- Undo/redo.
-- Some text controls (alignment, size, etc.).
-- Basic templating (dates currently supported):
-  * You can insert current datetime with `{dt}`.
-  * Dates can be formatted: `{dt | DD.MM.YYYY}`. [Day.js](https://day.js.org/docs/en/display/format) is used for date formatting.
-  * Objects with templating support: Text, Barcode (Code 128), QR Code.
-- Batch printing with CSV data.
-- Print preview. You can see how your label will look like before printing. 
-- Print offset ([#41](https://github.com/MultiMote/niimblue/issues/41#issuecomment-2460674507))
-- Print with OS printer (Chrome print dialog). \*
-  * Currently have some DPI problems so images may be blurry. Currently I don't know how to fix it.
-- Remember your most used print preview dialog parameters.
-- Print without preview if printer is connected (use saved parameters).
-- Post-processing algorithms (Threshold, Dither) for image rasterization.
-- Save/load label (localStorage or file system).
-- Save/load menu with thumbnails.
-- Export label to PNG.
-- Show localStorage used space, warn if data is too big.
-- If printer exists in models library, some parameters will be suggested (label types, print direction, etc.).
+  * Mirroring for double (cable) labels.
+- Label editor:
+  * Autosaving last used label size.
+  * Adding text, basic figures, images.
+  * Adding icons.
+  * Adding images by drag and drop.
+  * Keyboard shortcuts:
+    * `Ctrl + V` insert image or text from clipboard ([#29](https://github.com/MultiMote/niimblue/pull/29))
+    * `Ctrl + D` - clone object
+    * `Ctrl + Z` - undo
+    * `Ctrl + Y` or `Ctrl + Shift + Z`- redo
+    * `→` `↓` `↑` `←` - move selected objects
+    * `Del` or `Backspace` - delete selected objects
+    * `Esc` - discard selection
+  * Zoom with mouse wheel ([#59](https://github.com/MultiMote/niimblue/pull/59))
+  * Adding QR codes ([#9](https://github.com/MultiMote/niimblue/pull/9)).
+  * Adding Barcodes ([#10](https://github.com/MultiMote/niimblue/pull/10)).
+  * Importing ZPL labels as images via [Labelary](https://labelary.com) API.
+  * Cloning objects.
+  * Deleting objects.
+  * Centering objects (on double labels too).
+  * Undo/redo.
+  * Some text controls (alignment, size, etc.).
+  * Basic templating (dates currently supported):
+    - You can insert current datetime with `{dt}`.
+    - Dates can be formatted: `{dt | DD.MM.YYYY}`. [Day.js](https://day.js.org/docs/en/display/format) is used for date formatting.
+    - Objects with templating support: Text, Barcode (Code 128), QR Code.
+  * Batch printing with CSV data.
+- Save/load menu:
+  * Export/import label to localStorage or file system in JSON format.
+  * Export label to PNG.
+  * Label thumbnails.
+  * Show localStorage used space, warn if data is too big.
+- Print preview: 
+  * You can see how your label will look like before printing. 
+  * Print offset ([#41](https://github.com/MultiMote/niimblue/issues/41#issuecomment-2460674507))
+  * Print with OS printer (Chrome print dialog). \*
+    - Currently have some DPI problems so images may be blurry. Currently I don't know how to fix it.
+  * Remember your most used print preview dialog parameters.
+  * Print without preview if printer is connected (use saved parameters).
+  * Post-processing algorithms (Threshold, Dither) for image rasterization.
+  * If printer exists in models library, some parameters will be suggested (label types, print direction, etc.).
 - Experimental standalone apps:
   * Android (check [Releases](https://github.com/MultiMote/niimblue/releases/tag/snapshot) for apk).
   * iOS ([#62](https://github.com/MultiMote/niimblue/pull/62)).
