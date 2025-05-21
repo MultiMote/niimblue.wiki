@@ -1,4 +1,4 @@
-If you want to run Niimblue locally, you can use Docker as possible solution.
+If you want to run NiimBlue locally, you can use Docker as possible solution.
 
 ## Running
 
