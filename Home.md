@@ -43,6 +43,7 @@
 - Save/load menu:
   * Export/import label to localStorage or file system in JSON format.
   * Export label to PNG.
+  * Import ZPL labels (☁Labelary API).
   * Label thumbnails.
   * Show localStorage used space, warn if data is too big.
 - Print preview: 
