@@ -2,20 +2,16 @@
 
 ### ✅ Currently implemented
 
-- Localization:
-
-  [![translation](https://weblate.mmote.ru/widget/niimblue/web/multi-auto.svg)](https://weblate.mmote.ru/engage/niimblue/)
-
+- Localization:<br>
+    [![translation](https://weblate.mmote.ru/widget/niimblue/web/multi-auto.svg)](https://weblate.mmote.ru/engage/niimblue/)
 - Change print direction (controls from what side image will be encoded).
 - Label properties.
 - Label presets.
 - Import/export label presets.
 - Adding label presets yourself.
 - Label shapes: rectangle, rounded rectangle, circle.
-- Double (cable) labels. Tail length and tail position can be configured. 
-
-  ![image](https://github.com/user-attachments/assets/bb3f6337-69e1-4cd7-9207-4887496bfa49)
-
+- Double (cable) labels. Tail length and tail position can be configured.<br>
+    ![image](https://github.com/user-attachments/assets/bb3f6337-69e1-4cd7-9207-4887496bfa49)
 - Mirroring for double (cable) labels.
 - Autosaving last used label size.
 - Adding text, basic figures, images.
