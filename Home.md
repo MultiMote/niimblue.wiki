@@ -85,6 +85,7 @@
 - Packets not sending anymore in certain situations (after print cancel, on error).
 - Inserted icon is not vertically centered.
 - Added element invisible sometimes.
+- Confirmation dialogs don't work when installed as a PWA.
 
 \* Implemented partially or needs some tweaks.
 
