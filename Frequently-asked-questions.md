@@ -48,3 +48,10 @@ For Vivaldi 7.x you need to install NiimBlue as app (right click on the NiimBlue
 
 ![image](https://github.com/user-attachments/assets/2c4e8750-7d0c-4500-b353-4e1786be095f)
 
+# Error 6: DataError
+
+![image](https://github.com/user-attachments/assets/5b955530-c3f1-4475-bc0f-20045a4aaa53)
+
+It was reported that this was happening with some USB cables. Try a different cable.
+
+
