@@ -52,6 +52,6 @@ For Vivaldi 7.x you need to install NiimBlue as app (right click on the NiimBlue
 
 ![image](https://github.com/user-attachments/assets/5b955530-c3f1-4475-bc0f-20045a4aaa53)
 
-It was reported that this was happening with some USB cables. Try a different cable.
+It was reported that this was happening with some USB cables. Try a different cable/hub.
 
 
