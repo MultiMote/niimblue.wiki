@@ -34,6 +34,7 @@
   * Cloning objects.
   * Deleting objects.
   * Centering objects (on double labels too).
+  * Arrangement (send to front/back).
   * Undo/redo.
   * Some text controls (alignment, size, etc.).
   * Basic templating (dates currently supported):
