@@ -16,7 +16,7 @@ Packet capture files are what makes NiimBlue support new models.
 
 4. Start a NIIMBOT app and make a print.
 
-5. Press Ctrl+C in USBPcapCMD window. Now you attach a file with name you entered in step 3 in program directory.
+5. Press Ctrl+C in USBPcapCMD window. You will get a file with name you entered in step 3 in program directory.
 
 ## Android
 
