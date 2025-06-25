@@ -3,7 +3,7 @@
 NiimBlue does not use any hacks to bypass paper restrictions.
 It is not possible without firmware/tag modifications.
 
-You still need a valid RFID tag to print.
+You still need a valid RFID tag to print, otherwise you'll get about zero density print.
 
 The only thing is that this project does not send any requests to the vendor's server for additional verification.
 
