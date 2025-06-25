@@ -17,7 +17,7 @@ NiimBlue tries to support a wide range of models, but not all may be compatible.
 
 ## What is print direction?
 
-You can see the red line on your canvas. Roughly speaking, this is the position of the printer's print head relative to the label.
+You can see the red line on your canvas. Roughly speaking, this is the position of the printer's print head relative to the label. This is in what direction the data rows are encoded.
 
 ![printdir](https://github.com/user-attachments/assets/6a1f8960-290f-45aa-b5fd-47ef50c658cf)
 
