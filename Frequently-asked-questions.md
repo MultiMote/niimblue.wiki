@@ -59,6 +59,7 @@ To fix this issue you have to grant access to serial port. Example for Debian-li
 ```bash
 sudo usermod -a -G dialout $USER
 ```
+You have to logout after running this command.
 
 ## Error 6: DataError
 
