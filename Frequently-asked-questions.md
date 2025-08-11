@@ -73,4 +73,4 @@ It was reported that this was happening with some USB cables. Try a different ca
 
 Reported by [Brave Browser users](https://github.com/MultiMote/niimblue/issues/80).
 
-Solution is turn off Brave Shield.
+Solution is turn off Brave Shield / Anti-fingerprinting.
