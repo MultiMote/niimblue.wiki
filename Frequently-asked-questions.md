@@ -69,7 +69,8 @@ It was reported that this was happening with some USB cables. Try a different ca
 
 ## "Snow" on labels
 
-![C68C9278-D6B0-4D74-B34E-0FFFAF451268_1_102_o](https://github.com/user-attachments/assets/8c8ab018-0e84-487b-bc45-22b883bc2e6a)
+![C68C9278-D6B0-4D74-B34E-0FFFAF451268_1_102_o](https://github.com/user-attachments/assets/0ea319aa-13c7-4234-a488-152fa8dfe72b)
+
 
 Reported by [Brave Browser users](https://github.com/MultiMote/niimblue/issues/80).
 
