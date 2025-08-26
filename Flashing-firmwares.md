@@ -1,7 +1,7 @@
 1. Obtain new .bin firmware. Original firmware files can be found here: https://dev.mmote.ru/niimbot-fw/
 
 > [!WARNING]
-> Use only the firmware for your printer model. Also, do not use different major firmware versions (for example, if you have 5.14, do not flash 6.x).
+> Use only the firmware for your printer model. Do not use different major firmware versions (for example, if you have 5.14, do not flash 6.x) or [you will brick your printer](https://github.com/MultiMote/niimblue/issues/96).
 
 2. Connect your printer. Prefer USB connection (firmware process will be faster).
 
