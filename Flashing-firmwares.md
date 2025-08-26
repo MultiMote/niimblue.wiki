@@ -1,4 +1,5 @@
-Everything you do with your printer is at your own risk. I am not responsible for any damage you cause to your printer.
+> [!NOTE]
+> Everything you do with your printer is at your own risk. I am not responsible for any damage you cause to your printer.
 
 1. Obtain new .bin firmware. Original firmware files can be found here: https://dev.mmote.ru/niimbot-fw/
 
