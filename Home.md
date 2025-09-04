@@ -27,7 +27,7 @@
     * `Del` or `Backspace` - delete selected objects
     * `Esc` - discard selection
   * Zoom with mouse wheel ([#59](https://github.com/MultiMote/niimblue/pull/59))
-  * Adding QR codes ([#9](https://github.com/MultiMote/niimblue/pull/9)).
+  * Adding QR codes ([#9](https://github.com/MultiMote/niimblue/pull/9)) with advanced options.
   * Adding Barcodes ([#10](https://github.com/MultiMote/niimblue/pull/10)).
   * Importing ZPL labels as images via [Labelary](https://labelary.com) API.
   * Cloning objects.
