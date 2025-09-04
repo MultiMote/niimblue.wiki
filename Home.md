@@ -30,7 +30,6 @@
   * Adding QR codes ([#9](https://github.com/MultiMote/niimblue/pull/9)).
   * Adding Barcodes ([#10](https://github.com/MultiMote/niimblue/pull/10)).
   * Importing ZPL labels as images via [Labelary](https://labelary.com) API.
-  * Adding ZPL labels (☁Labelary API) as images.
   * Cloning objects.
   * Deleting objects.
   * Centering objects (on double labels too).
