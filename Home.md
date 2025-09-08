@@ -91,7 +91,7 @@ See niimbluelib (hardware interface) features [here](https://github.com/MultiMot
 
 ## Why this name
 
-I originally wanted to just create a library to work with NIIMBOT printers via Web Bluetooth. So the name came up with `NIIM`BOT `Blue`tooth (lib).
+I originally wanted to just create a library to work with NIIMBOT printers via Web Bluetooth. So the name came up with [NIIM]BOT [Blue]tooth (lib).
 Later I decided to make a complete application and split the project into two: NiimBlue and NiimBlueLib.
 
 ## Other info
