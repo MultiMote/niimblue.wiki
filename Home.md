@@ -62,7 +62,6 @@
 
 ### ⚒ Todo
 
-- Check Brave browser anti-fingerprinting and warn if it turned on.
 - Warn on unsaved changed.
 - Maybe discard selection by clicking on page background.
 - Printer settings menu (debug menu rework).
