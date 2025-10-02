@@ -102,3 +102,5 @@ Later I decided to make a complete application and split the project into two: N
 [niimbluelib docs](https://multimote.github.io/niimbluelib/) (NIIMBOT protocol and API)
 
 [Discord Chat](https://discord.gg/jXPAfZVd8a) (troubleshooting, testing and other)
+
+[Printer wiki](https://printers.niim.blue)
