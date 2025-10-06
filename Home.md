@@ -62,6 +62,7 @@
 
 ### ⚒ Todo
 
+- Override image post-processing algorithm for each image.
 - Warn on unsaved changed.
 - Maybe discard selection by clicking on page background.
 - Printer settings menu (debug menu rework).
