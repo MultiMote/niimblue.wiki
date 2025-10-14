@@ -6,7 +6,7 @@
 > [!WARNING]
 > Use only the firmware for your printer model. Do not use different major firmware versions (for example, if you have 5.14, do not flash 6.x) or [you will brick your printer](https://github.com/MultiMote/niimblue/issues/96).
 
-2. Connect your printer. Prefer USB connection (firmware process will be faster).
+2. Open [niim.blue](https://niim.blue/). Connect your printer. Prefer USB connection (firmware process will be faster).
 
    Open the printer's "Gear" menu, enter the new firmware version (it should match the version of the bin file).
 
