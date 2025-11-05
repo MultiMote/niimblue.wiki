@@ -100,7 +100,7 @@ Later I decided to make a complete application and split the project into two: N
 
 [Testing with Arch linux](https://github.com/MultiMote/niimblue/issues/43#issuecomment-2454117605) (Artix for example)
 
-[niimbluelib docs](https://multimote.github.io/niimbluelib/) (NIIMBOT protocol and API)
+[niimbluelib docs](https://niim-docs.pages.dev/) (NIIMBOT protocol and API)
 
 [Discord Chat](https://discord.gg/jXPAfZVd8a) (troubleshooting, testing and other)
 
