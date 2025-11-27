@@ -62,6 +62,7 @@
 
 ### ⚒ Todo
 
+- locally store the RFID barcode, and associate it with the most recent user-selected label size for that barcode
 - Override image post-processing algorithm for each image.
 - Warn on unsaved changed.
 - Maybe discard selection by clicking on page background.
