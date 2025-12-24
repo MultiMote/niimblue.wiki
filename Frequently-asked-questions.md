@@ -13,7 +13,7 @@ In addition, the printer also stores the tag data in internal memory (something 
 
 Unfortunately, print sequence is not same across different printer models.
 
-In order to support a wide model range, print tasks have been implemented.
+In order to support a wide model range, [print tasks](https://printers.niim.blue/interfacing/print-tasks/) have been implemented.
 
 The name of the print task does not necessarily represent the only model it will work with. I named the printing tasks after the first model I found with this version of the protocol. The other models are most likely supported by this project. You just need to select a print task that works with your printer if it did not happen automatically. 
 
