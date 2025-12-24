@@ -9,6 +9,14 @@ The only thing is that this project does not send any requests to the vendor's s
 
 In addition, the printer also stores the tag data in internal memory (something around 10 tags), so you can't trick the printer by removing the tag after reading it and printing without increasing the counter (unless you have old model/firmware). The tag data will be written to the tag the next time it is read.
 
+## What are print tasks? Why I have to use D110_M print task on my B21 Pro? Please add B21 Pro support.
+
+Unfortunately, print sequence is not same across different printer models.
+
+In order to support a wide model range, print tasks have been implemented.
+
+The name of the print task does not necessarily represent the only model it will work with. I named the printing tasks after the first model I found with this version of the protocol. The other models are most likely supported by this project. You just need to select a print task that works with your printer if it did not happen automatically. 
+
 ## My printed labels are blank
 
 Before creating an Issue, try to print with original app. Maybe the problem is not NiimBlue.
