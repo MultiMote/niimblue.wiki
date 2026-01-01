@@ -8,14 +8,17 @@
 
 2. Open [niim.blue](https://niim.blue/). Connect your printer. Prefer USB connection (firmware process will be faster).
 
-   Open the printer's "Gear" menu, enter the new firmware version (it should match the version of the bin file).
+   Open the printer's "Gear" menu, select new firmware, enter firmware bin version (it can be filled automatically from file name or firmware header).
 
-   ![NVIDIA_Share_Uuw9EUxbuF](https://github.com/user-attachments/assets/7fce2d06-4752-422e-a20e-5c5211625fae)
+   <img width="443" height="605" alt="image" src="https://github.com/user-attachments/assets/9bb9235d-c185-4326-8cbb-f3c368608cef" />
 
-3. Press "Upgrade FW" and select the firmware file.
 
-4. Wait for flashing to finish. Please keep the NiimBlue tab in the foreground.
+3. Press "Burn". Press "OK" on confirmation.
 
-    ![image](https://github.com/user-attachments/assets/329f8485-92e2-4a54-9fd1-1ccb65c0a2b1)
+   <img width="528" height="189" alt="image" src="https://github.com/user-attachments/assets/e28c5502-835c-432a-a816-5747f517d93c" />
+
+4. Wait for flashing to finish. Please keep the NiimBlue tab on the foreground.
+   
+   <img width="331" height="111" alt="image" src="https://github.com/user-attachments/assets/72eede13-e64d-46ca-9703-c41d311cfc24" />
 
 5. After flashing, the device will be unresponsive for a few seconds.
