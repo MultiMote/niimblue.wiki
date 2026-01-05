@@ -7,8 +7,6 @@ You still need a valid RFID tag to print, otherwise you'll get about zero densit
 
 The only thing is that this project does not send any requests to the vendor's server for additional verification.
 
-In addition, the printer also stores the tag data in internal memory (something around 10 tags), so you can't trick the printer by removing the tag after reading it and printing without increasing the counter (unless you have old model/firmware). The tag data will be written to the tag the next time it is read.
-
 ## What are print tasks? Why I have to use D110_M print task on my B21 Pro? Please add B21 Pro support.
 
 Unfortunately, print sequence is not same across different printer models.
