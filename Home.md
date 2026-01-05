@@ -46,7 +46,10 @@
   * Export label to PNG.
   * Label thumbnails.
   * Show localStorage used space, warn if data is too big.
-  * Export label as URL.
+  * Export label as URL. NiimBlue supports two types of data:
+    - `https://niim.blue/#load=<base64_of_gzipped_label_json>`
+    - `https://niim.blue/#uload=<base64_of_label_json>`
+
 - Print preview: 
   * You can see how your label will look like before printing. 
   * Print offset ([#41](https://github.com/MultiMote/niimblue/issues/41#issuecomment-2460674507))
