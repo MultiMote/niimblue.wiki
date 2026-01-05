@@ -46,6 +46,7 @@
   * Export label to PNG.
   * Label thumbnails.
   * Show localStorage used space, warn if data is too big.
+  * Export label as URL.
 - Print preview: 
   * You can see how your label will look like before printing. 
   * Print offset ([#41](https://github.com/MultiMote/niimblue/issues/41#issuecomment-2460674507))
@@ -73,7 +74,6 @@
 - Query fonts from Android app.
 - Add custom fonts.
 - Implement multi-page prints natively.
-- Insert images with dropping on canvas.
 - Set what pages to print in multi-page prints (CSV).
 - Make app work offline (service workers).
 - UI/UX improvements. If you have any proposals - feel free to create [an issue](https://github.com/MultiMote/niimblue/issues) or pull request.
