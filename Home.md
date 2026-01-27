@@ -41,6 +41,7 @@
     - Dates can be formatted: `{dt | DD.MM.YYYY}`. [Day.js](https://day.js.org/docs/en/display/format) is used for date formatting.
     - Objects with templating support: Text, Barcode (Code 128), QR Code.
   * Batch printing with CSV data.
+    - Use `$times` as column name to set row repeat count.
 - Save/load menu:
   * Export/import label to localStorage or file system in JSON format.
   * Export label to PNG.
