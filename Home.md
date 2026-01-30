@@ -17,6 +17,7 @@
   * Autosaving last used label size.
   * Adding text, basic figures, images.
   * Adding icons.
+    * Add user SVG icons to library.
   * Adding images by drag and drop.
   * Keyboard shortcuts:
     * `Ctrl + V` insert image or text from clipboard ([#29](https://github.com/MultiMote/niimblue/pull/29))
