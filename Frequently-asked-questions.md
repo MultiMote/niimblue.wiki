@@ -84,7 +84,7 @@ Solution is turn off Brave Shield / Anti-fingerprinting.
 
 ## Why firmware/hardware version shown in strange format?
 
-![]("https://github.com/user-attachments/assets/34bd5c87-67d1-4a7e-9ad0-46760746821b")
+![](https://github.com/user-attachments/assets/34bd5c87-67d1-4a7e-9ad0-46760746821b)
 
 Different models interpret version bytes differently. I haven't found a way to correctly determine the format. You can try to match your version at [fw.niim.blue](https://fw.niim.blue/stable/).
 
