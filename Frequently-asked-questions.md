@@ -88,4 +88,9 @@ Solution is turn off Brave Shield / Anti-fingerprinting.
 
 Different models interpret version bytes differently. I haven't found a way to correctly determine the format. You can try to match your version at [fw.niim.blue](https://fw.niim.blue/stable/).
 
+# How to change empty label default text?
+
+You can completely replace the default template by clicking "make default".
+
+![](https://github.com/user-attachments/assets/e7876595-0e7d-4939-ae6c-3fa8772fd735)
 
