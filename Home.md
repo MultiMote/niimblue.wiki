@@ -16,6 +16,7 @@
 - Label designer:
   * Autosaving last used label size.
   * Adding text, basic figures, images.
+    * Text autosize supported.
   * Adding icons.
     * Add user SVG icons to library.
   * Adding images by drag and drop.
@@ -75,7 +76,6 @@
 - Printer settings menu (debug menu rework).
 - Variables menu.
 - Rework canvas scaling (https://codepen.io/Fjonan/pen/QwLgEby as reference maybe).
-- Font autosize.
 - Query fonts from Android app.
 - Add custom fonts.
 - Implement multi-page prints natively.
