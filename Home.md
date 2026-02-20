@@ -17,6 +17,10 @@
   * Autosaving last used label size.
   * Adding text, basic figures, images.
     * Text autosize supported.
+    * Query system fonts (supported on desktop browsers).
+    * Add custom fonts      
+      ![image](https://github.com/user-attachments/assets/16a05b57-9cd6-42fb-917d-e4e6d08d79a7)
+
   * Adding icons.
     * Add user SVG icons to library.
   * Adding images by drag and drop.
