@@ -83,7 +83,6 @@
 - Variables menu.
 - Rework canvas scaling (https://codepen.io/Fjonan/pen/QwLgEby as reference maybe).
 - Query fonts from Android app.
-- Add custom fonts.
 - Implement multi-page prints natively.
 - Set what pages to print in multi-page prints (CSV).
 - Make app work offline (service workers).
