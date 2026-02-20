@@ -65,7 +65,7 @@
 - Experimental standalone apps:
   * Android (check [Releases](https://github.com/MultiMote/niimblue/releases/tag/snapshot) for apk).
   * iOS ([#62](https://github.com/MultiMote/niimblue/pull/62)).
-- Firmware flasher. Collected firmwares are hosted [here](https://dev.mmote.ru/niimbot-fw).
+- Firmware flasher. Collected firmware images are hosted [here](https://dev.mmote.ru/niimbot-fw).
 
 ### ⚒ Todo
 
