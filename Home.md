@@ -18,6 +18,8 @@
   * Adding text, basic figures, images.
     * Text autosize supported.
     * Query system fonts (supported on desktop browsers).
+      ![image](https://github.com/user-attachments/assets/81c34b64-d56b-46de-9e48-4919184626e2)
+
     * Add custom fonts      
       ![image](https://github.com/user-attachments/assets/16a05b57-9cd6-42fb-917d-e4e6d08d79a7)
 
