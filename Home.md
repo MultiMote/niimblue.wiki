@@ -37,7 +37,9 @@
   * Zoom with mouse wheel ([#59](https://github.com/MultiMote/niimblue/pull/59))
   * Adding QR codes ([#9](https://github.com/MultiMote/niimblue/pull/9)) with advanced options.
   * Adding Barcodes ([#10](https://github.com/MultiMote/niimblue/pull/10)).
+  * Adding ArUco markers ([#119](https://github.com/MultiMote/niimblue/pull/119))
   * Importing ZPL labels as images via [Labelary](https://labelary.com) API.
+  * Importing PDF.
   * Cloning objects.
   * Deleting objects.
   * Centering objects (on double labels too).
