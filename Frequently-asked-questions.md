@@ -46,9 +46,6 @@ You can also add your own fonts
 
 <img width="568" height="342" alt="image" src="https://github.com/user-attachments/assets/4b0fd4b1-3d28-4d39-9bd1-8aa75c5a4383" />
 
-
-Example: `["Arial","Noto Sans Variable","Calibri"]`
-
 ## `No port selected by the user` or `Web Bluetooth is not supported on this platform`
 
 Looks like your browser has some permission problems. 
