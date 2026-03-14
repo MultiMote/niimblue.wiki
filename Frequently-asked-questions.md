@@ -34,11 +34,7 @@ You can see the red line on your canvas. Roughly speaking, this is the position 
 
 Solution:
 
-Press "Load system fonts" button (visible if your browser [supports this feature](https://developer.mozilla.org/en-US/docs/Web/API/Window/queryLocalFonts#browser_compatibility)). List will be filled with system fonts.
-
-![image](https://github.com/user-attachments/assets/195e249c-bf0f-457d-83e7-1b95a31e51ce)
-
-Font list will be cached to browser localStorage.
+Press "Load system fonts" button (visible if your browser [supports this feature](https://developer.mozilla.org/en-US/docs/Web/API/Window/queryLocalFonts#browser_compatibility)). List will be filled with system fonts and cached to browser localStorage.
 
 You can also add your own fonts
 
