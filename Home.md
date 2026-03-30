@@ -27,7 +27,7 @@
     * Add user SVG icons to library.
   * Adding images by drag and drop.
   * Adding QR codes ([#9](https://github.com/MultiMote/niimblue/pull/9)) with advanced options.
-    * Use `hex:` prefix in QR Code content to encode binary data.
+    * Use `hex:` prefix in QR Code content to encode binary data. Example: `hex:4E69696D426C7565`.
   * Adding Barcodes ([#10](https://github.com/MultiMote/niimblue/pull/10)).
   * Adding ArUco markers ([#119](https://github.com/MultiMote/niimblue/pull/119))
   * Importing ZPL labels as images via [Labelary](https://labelary.com) API.
