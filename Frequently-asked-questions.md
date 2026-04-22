@@ -90,3 +90,6 @@ You can completely replace the default template by clicking "make default".
 
 ![](https://github.com/user-attachments/assets/e7876595-0e7d-4939-ae6c-3fa8772fd735)
 
+## I have other problem
+
+Ask in `#troubleshooting` channel in [Discord](https://discord.gg/jXPAfZVd8a)
