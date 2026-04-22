@@ -17,7 +17,7 @@ The name of the print task does not necessarily represent the only model it will
 
 ## My printed labels are blank
 
-Before creating an Issue, try to print with original app. Maybe the problem is not NiimBlue.
+Before creating an Issue, try to print with original app. Maybe the problem is not NiimBlue. You may have loaded the paper the upside down.
 
 NiimBlue tries to support a wide range of models, but not all may be compatible. In order to add support for your model, you will need to do a packet dump of a successful print (see relevant Wiki page).
 
