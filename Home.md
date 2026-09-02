@@ -72,6 +72,7 @@
   * Print without preview if printer is connected (use saved parameters).
   * Post-processing algorithms (Threshold, Dither) for image rasterization.
   * If printer exists in models library, some parameters will be suggested (label types, print direction, etc.).
+  * Double color printing.
 - Experimental standalone apps:
   * Android (check [Releases](https://github.com/MultiMote/niimblue/releases/tag/snapshot) for apk).
   * iOS ([#62](https://github.com/MultiMote/niimblue/pull/62)).
