@@ -10,15 +10,16 @@
 
    Open the printer's "Gear" menu, select new firmware, enter firmware bin version (it can be filled automatically from file name or firmware header).
 
-   <img width="443" height="605" alt="image" src="https://github.com/user-attachments/assets/9bb9235d-c185-4326-8cbb-f3c368608cef" />
+   <img width="464" height="474" alt="image" src="https://github.com/user-attachments/assets/ce6f94cf-f951-42c8-a6b2-4537420c02a2" />
 
 
 3. Press "Burn". Press "OK" on confirmation.
-
-   <img width="528" height="189" alt="image" src="https://github.com/user-attachments/assets/e28c5502-835c-432a-a816-5747f517d93c" />
+   
+   <img width="437" height="115" alt="image" src="https://github.com/user-attachments/assets/87e84309-1c08-44df-9a50-ec0906722177" />
 
 4. Wait for flashing to finish. Please keep the NiimBlue tab on the foreground.
-   
-   <img width="331" height="111" alt="image" src="https://github.com/user-attachments/assets/72eede13-e64d-46ca-9703-c41d311cfc24" />
+     
+   <img width="291" height="108" alt="image" src="https://github.com/user-attachments/assets/c0c95b66-2086-447e-97b4-e1c5bd143be8" />
+
 
 5. After flashing, the device will be unresponsive for a few seconds.
