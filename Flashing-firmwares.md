@@ -4,8 +4,10 @@
 >
 > Everything you do with your printer is at your own risk. I am not responsible for any damage you cause to your printer.
 >
-> Use only the firmware for your printer model. Do not use different major firmware versions (for example, if you have 5.14, do not flash 6.x) or [you 
-will brick your printer](https://github.com/MultiMote/niimblue/issues/96).
+> * Use only the firmware for your printer model.
+> * Do not use different major firmware versions (for example, if you have 5.14, do not flash 6.x). Usually major firmware version should match the major hardware version. Example: FW `4.13`, HW `4.01`.
+> * Your device [will be bricked](https://github.com/MultiMote/niimblue/issues/96) if you ignore lines above. Have a nice day.
+
 
 1. Obtain new .bin firmware. Original firmware files can be found here: https://fw.niim.blue
 
