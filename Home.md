@@ -84,7 +84,6 @@
 - Override image post-processing algorithm for each image.
 - Warn on unsaved changed.
 - Maybe discard selection by clicking on page background.
-- Printer settings menu (debug menu rework).
 - Variables menu.
 - Rework canvas scaling (https://codepen.io/Fjonan/pen/QwLgEby as reference maybe).
 - Query fonts from Android app.
