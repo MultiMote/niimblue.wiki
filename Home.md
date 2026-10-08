@@ -50,7 +50,8 @@
   * Some text controls (alignment, size, etc.).
   * Basic templating (dates currently supported):
     - You can insert current datetime with `{dt}`.
-    - Dates can be formatted: `{dt | DD.MM.YYYY}`. [Day.js](https://day.js.org/docs/en/display/format) is used for date formatting.
+    - Datetime can be formatted: `{dt | DD.MM.YYYY}`. [Day.js](https://day.js.org/docs/en/display/format) is used for formatting.
+    - You can add interval to datetime: `{dt+1d}`, `{dt-2w}`.
     - Objects with templating support: Text, Barcode (Code 128), QR Code.
   * Batch printing with CSV data.
     - Use `$times` as column name to set row repeat count.
